@@ -20,13 +20,13 @@
   },
   "dependencies": {
     "@babel/parser": "^8.1.2",
-    "@swc-next/parser": "^0.8.0",
+    "@swc-next/parser": "^0.9.0",
     "@swc/core": "^1.16.22",
     "acorn": "^8.19.0",
     "oxbox": "0.1.0",
     "oxc-parser": "^0.161.0",
     "tinybench": "^6.2.3",
-    "yuku": "^0.29.0"
+    "yuku": "^0.30.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
